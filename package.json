@@ -1,0 +1,53 @@
+{
+  "dependencies": {
+    "@cacheable/node-cache": "^1.7.4",
+    "@google/genai": "^1.34.0",
+    "@xenova/transformers": "^2.17.2",
+    "archiver": "^7.0.1",
+    "axios": "^1.13.5",
+    "baileys": "github:WhiskeySockets/Baileys",
+    "cheerio": "^1.1.2",
+    "crypto": "^1.0.1",
+    "crypto-js": "^4.2.0",
+    "dns": "^0.2.2",
+    "dotenv": "^17.2.4",
+    "file-type": "^21.3.0",
+    "jimp": "^1.6.0",
+    "jszip": "^3.10.1",
+    "moment-timezone": "^0.6.0",
+    "node-fetch": "^3.3.2",
+    "os": "^0.1.2",
+    "pino": "^9.14.0",
+    "pm2": "^6.0.14",
+    "qrcode-terminal": "^0.12.0",
+    "qs": "^6.14.1",
+    "sharp": "^0.34.5",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "tough-cookie": "^6.0.0",
+    "wa-sticker-formatter": "^4.4.4",
+    "zencf": "^2.0.3"
+  },
+  "name": "Acodex AI",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --inspect --expose-gc index.js",
+    "start": "node launcher.js"
+  },
+  "keywords": [
+    "baileys",
+    "whatsapp",
+    "acodexai"
+  ],
+  "author": "Kado-chan",
+  "license": "MIT",
+  "type": "module",
+  "imports": {
+    "#helper": "./system/helper.js",
+    "#kyhlpr": "./user/helper/kyhlpr.js",
+    "#simple": "./user/helper/baileys-generic.js",
+    "#cache": "./user/helper/message-store.js"
+  }
+}
